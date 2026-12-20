@@ -63,7 +63,7 @@ export default function StorePage() {
     const itemsSummary = cart.map((i) => `${i.product.name} (${i.variant}) x${i.qty}`).join(", ");
     setLoading(true);
 
-    const webhookUrl = (process.env.NEXT_PUBLIC_ORDER_WEBHOOK_URL || "").trim();
+    const webhookUrl = (process.env.NEXT_PUBLIC_ORDER_WEBHOOK_URL || "https://script.google.com/macros/s/AKfycby0s4gcX4QJSy8omwLc3-9OveSX-M-F4J810V8t4Ja5PnP32jHSw7KK5TEjdR2wUDxr/exec").trim();
     const waFallbackText = encodeURIComponent(
       `Assalam-o-Alaikum MyCarVibe! Placing COD order:\n` +
         `Name: ${name}\n` +
@@ -348,4 +348,5 @@ export default function StorePage() {
     </main>
   );
 }
+
 
