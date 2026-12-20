@@ -35,3 +35,4 @@ export const PRODUCTS: Product[] = [
   { id: "AMB-02", name: "4-in-1 Fast Charger + Fiber LED Strip", price: 2750, oldPrice: 3400, badge: "Night Vibe", variants: ["12V Kit"], image: "/images/amb-02.jpeg", description: "Warm/RGB cabin glow plus fast charging." },
 ];
 
+
