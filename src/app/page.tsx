@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useState } from "react";
 import { PRODUCTS, STORE_CONFIG, Product } from "../data/products";
@@ -63,8 +63,27 @@ export default function StorePage() {
     const itemsSummary = cart.map((i) => `${i.product.name} (${i.variant}) x${i.qty}`).join(", ");
     setLoading(true);
 
+    const webhookUrl = (process.env.NEXT_PUBLIC_ORDER_WEBHOOK_URL || "").trim();
+    const waFallbackText = encodeURIComponent(
+      `Assalam-o-Alaikum MyCarVibe! Placing COD order:\n` +
+        `Name: ${name}\n` +
+        `Phone: ${cleanPhone}\n` +
+        `City: ${city}\n` +
+        `Address: ${address}\n` +
+        `Items: ${itemsSummary}\n` +
+        `Total: PKR ${total.toLocaleString()} (${paymentMethod})`
+    );
+    const waFallbackUrl = `https://wa.me/923187258758?text=${waFallbackText}`;
+
+    if (!webhookUrl.startsWith("https://script.google.com/macros/s/")) {
+      setError("Order logging is temporarily offline. Opening WhatsApp to send your order.");
+      window.open(waFallbackUrl, "_blank", "noopener,noreferrer");
+      setLoading(false);
+      return;
+    }
+
     try {
-      const res = await fetch(process.env.NEXT_PUBLIC_ORDER_WEBHOOK_URL || "", {
+      const res = await fetch(webhookUrl, {
         method: "POST",
         redirect: "follow",
         headers: { "Content-Type": "text/plain;charset=utf-8" },
@@ -329,3 +348,4 @@ export default function StorePage() {
     </main>
   );
 }
+
