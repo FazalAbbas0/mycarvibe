@@ -21,16 +21,16 @@ export interface Product {
 }
 
 export const PRODUCTS: Product[] = [
-  { id: "KEY-01", name: "Leather Zipper Key Cover (Matte Black)", price: 1250, oldPrice: 1600, badge: "Cantt Pick", variants: ["Civic / City"], image: "/images/key-01.jpg", description: "Snug cabin key protection with clean hardware." },
-  { id: "KEY-02", name: "TPU Key Cover + Metal Keychain", price: 1050, oldPrice: 1400, variants: ["Corolla / Yaris"], image: "/images/key-02.jpg", description: "Pocket-friendly key shell and alloy ring." },
-  { id: "KEY-03", name: "TPU Key Cover (Silver Trim)", price: 900, oldPrice: 1200, variants: ["Swift / Alto"], image: "/images/key-03.jpg", description: "Everyday commuter fitment with zero button lag." },
-  { id: "ORG-01", name: "PU Leather Sun-Visor Tissue Case", price: 1050, oldPrice: 1450, badge: "Bundle Ready", variants: ["Black", "Beige"], image: "/images/org-01.jpg", description: "Clips cleanly to sun visor; no loose boxes." },
-  { id: "ORG-02", name: "Sun-Visor Sunglasses Holder", price: 1200, oldPrice: 1600, variants: ["Matte Black"], image: "/images/org-02.jpg", description: "One-hand clip mount for shades." },
-  { id: "ORG-03", name: "Leather Seat-Gap Filler (Pair)", price: 1850, oldPrice: 2400, variants: ["Universal Pair"], image: "/images/org-03.jpg", description: "Stops phones and cards slipping between seats." },
-  { id: "ORG-04", name: "Memory Foam Armrest Cushion Pad", price: 1500, oldPrice: 1950, variants: ["Black Stitch"], image: "/images/org-04.jpg", description: "Wipe-clean comfort pad for long drives." },
-  { id: "TRM-01", name: "Carbon Fiber Gear Box U-Trim", price: 2200, oldPrice: 2900, badge: "Reels Hit", variants: ["Civic X / FC"], image: "/images/trm-01.jpg", description: "Instant console refresh for Reels shots." },
-  { id: "TRM-02", name: "Carbon Fiber Steering Trim", price: 1800, oldPrice: 2300, variants: ["Civic / Corolla"], image: "/images/trm-02.jpg", description: "Sporty cabin accent with clean adhesive fit." },
-  { id: "TRM-03", name: "Velvet Non-Slip Dashboard Mat", price: 1650, oldPrice: 2100, variants: ["Corolla", "Civic", "Alto"], image: "/images/trm-03.jpg", description: "Cuts glare and holds small items steady." },
-  { id: "AMB-01", name: "Solar / Vent Cabin Diffuser", price: 1550, oldPrice: 2000, variants: ["Matte Black"], image: "/images/amb-01.jpg", description: "Subtle scent hardware for daily drives." },
-  { id: "AMB-02", name: "4-in-1 Fast Charger + Fiber LED Strip", price: 2750, oldPrice: 3400, badge: "Night Vibe", variants: ["12V Kit"], image: "/images/amb-02.jpg", description: "Warm/RGB cabin glow plus fast charging." },
+  { id: "KEY-01", name: "Leather Zipper Key Cover (Matte Black)", price: 1250, oldPrice: 1600, badge: "Cantt Pick", variants: ["Civic / City"], image: "/images/key-01.jpeg", description: "Snug cabin key protection with clean hardware." },
+  { id: "KEY-02", name: "TPU Key Cover + Metal Keychain", price: 1050, oldPrice: 1400, variants: ["Corolla / Yaris"], image: "/images/key-02.jpeg", description: "Pocket-friendly key shell and alloy ring." },
+  { id: "KEY-03", name: "TPU Key Cover (Silver Trim)", price: 900, oldPrice: 1200, variants: ["Swift / Alto"], image: "/images/key-03.jpeg", description: "Everyday commuter fitment with zero button lag." },
+  { id: "ORG-01", name: "PU Leather Sun-Visor Tissue Case", price: 1050, oldPrice: 1450, badge: "Bundle Ready", variants: ["Black", "Beige"], image: "/images/org-01.jpeg", description: "Clips cleanly to sun visor; no loose boxes." },
+  { id: "ORG-02", name: "Sun-Visor Sunglasses Holder", price: 1200, oldPrice: 1600, variants: ["Matte Black"], image: "/images/org-02.jpeg", description: "One-hand clip mount for shades." },
+  { id: "ORG-03", name: "Leather Seat-Gap Filler (Pair)", price: 1850, oldPrice: 2400, variants: ["Universal Pair"], image: "/images/org-03.jpeg", description: "Stops phones and cards slipping between seats." },
+  { id: "ORG-04", name: "Memory Foam Armrest Cushion Pad", price: 1500, oldPrice: 1950, variants: ["Black Stitch"], image: "/images/org-04.jpeg", description: "Wipe-clean comfort pad for long drives." },
+  { id: "TRM-01", name: "Carbon Fiber Gear Box U-Trim", price: 2200, oldPrice: 2900, badge: "Reels Hit", variants: ["Civic X / FC"], image: "/images/trm-01.jpeg", description: "Instant console refresh for Reels shots." },
+  { id: "TRM-02", name: "Carbon Fiber Steering Trim", price: 1800, oldPrice: 2300, variants: ["Civic / Corolla"], image: "/images/trm-02.jpeg", description: "Sporty cabin accent with clean adhesive fit." },
+  { id: "TRM-03", name: "Velvet Non-Slip Dashboard Mat", price: 1650, oldPrice: 2100, variants: ["Corolla", "Civic", "Alto"], image: "/images/trm-03.jpeg", description: "Cuts glare and holds small items steady." },
+  { id: "AMB-01", name: "Solar / Vent Cabin Diffuser", price: 1550, oldPrice: 2000, variants: ["Matte Black"], image: "/images/amb-01.jpeg", description: "Subtle scent hardware for daily drives." },
+  { id: "AMB-02", name: "4-in-1 Fast Charger + Fiber LED Strip", price: 2750, oldPrice: 3400, badge: "Night Vibe", variants: ["12V Kit"], image: "/images/amb-02.jpeg", description: "Warm/RGB cabin glow plus fast charging." },
 ];
